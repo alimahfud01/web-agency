@@ -1,10 +1,9 @@
 body {
+    min-height: 100vh;
     font-family: "Open Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: auto;
     font-style: normal;
-    font-variation-settings:
-        "wdth" 100;
     background-image: url("img/faded-office.png");
     background-size: cover;
     display: flex;
@@ -13,6 +12,7 @@ body {
 }
 
 .main {
+    margin-left: 8%;
     max-width: 40%;
 }
 
