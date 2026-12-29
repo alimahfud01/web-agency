@@ -1,0 +1,36 @@
+body {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    background-image: url("img/faded-office.png");
+    background-size: cover;
+}
+
+.main {
+    margin: 8% 0% 0% 5%;
+    max-width: 40%;
+}
+
+h1 {
+    font-size: clamp(1.5rem, 1rem + 2.5vw, 3.5rem);;
+}
+
+p {
+    font-size: clamp(1rem, 0.85rem + 0.6vw, 1.25rem);
+}
+
+.ctx {
+    border-bottom: 3px solid #0ea5e9;;
+}
+
+.btn {
+    font-size: clamp(1rem, 0.85rem + 0.6vw, 1.25rem);
+    margin-top: 15px;
+    padding: 15px 20px;
+    border: none;
+    background-color: #0ea5e9;
+    color: white;
+}
